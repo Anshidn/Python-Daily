@@ -6,11 +6,12 @@
 
 word1=list(input("Enter first word :").lower())
 word2=list(input("Enter second word :").lower())
-
+print(word1)
 for i in range(len(word1)):
     for j in range(i+1,len(word1)):
         if ord(word1[i])>ord(word1[j]):
             word1[i], word1[j] =word1[j], word1[i]
+
 word1="".join(word1)
 
 
